@@ -169,6 +169,16 @@
       venue: "arXiv:2610.31044"
       url: "https://arxiv.org/abs/2610.31044"
 
+- name: {en: "Yuxin Wang", zh: "王钰鑫"}
+  since: "2023–2025"
+  status: alumni
+  affiliation:
+    en: "Formerly PhD student (joint training), Northeastern University"
+    zh: "原东北大学博士生（联合培养）"
+  now:
+    en: "Postdoc at the University of Western Australia"
+    zh: "西澳大学博士后"
+
 - name: {en: "Bo Liang", zh: "梁博"}
   since: "2023–2025"
   status: alumni

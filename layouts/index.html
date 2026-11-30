@@ -24,7 +24,7 @@
           </div>
           <p class="member__affil">{{ partial "bi.html" (dict "v" .affiliation "lang" $lang) }}</p>
           {{ with .now }}<p class="member__now"><span class="member__now-label">{{ i18n "now_label" }}</span> {{ partial "bi.html" (dict "v" . "lang" $lang) }}</p>{{ end }}
-          <p class="member__research">{{ partial "bi.html" (dict "v" .research "lang" $lang) }}</p>
+          {{ with .research }}<p class="member__research">{{ partial "bi.html" (dict "v" . "lang" $lang) }}</p>{{ end }}
           {{ with .pubs }}
             <ul class="member__pubs">
               {{ range . }}
