@@ -169,7 +169,7 @@
       venue: "arXiv:2610.31044"
       url: "https://arxiv.org/abs/2610.31044"
 
-- name: {en: "Yuxin Wang", zh: "王钰鑫"}
+- name: {en: "Yu-Xin Wang", zh: "王钰鑫"}
   since: "2023–2025"
   status: alumni
   affiliation:
@@ -178,6 +178,13 @@
   now:
     en: "Postdoc at the University of Western Australia"
     zh: "西澳大学博士后"
+  research:
+    en: "Deep-learning searches for gravitational-wave signals beyond general relativity."
+    zh: "基于深度学习的超越广义相对论引力波信号搜索。"
+  pubs:
+    - title: "Search for exotic gravitational wave signals beyond general relativity using deep learning"
+      venue: "Phys. Rev. D 112, 024030 (2025)"
+      url: "https://arxiv.org/abs/2410.20129"
 
 - name: {en: "Bo Liang", zh: "梁博"}
   since: "2023–2025"
