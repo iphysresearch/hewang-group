@@ -3,6 +3,7 @@
 
 <section class="site-hero">
   <div class="wrap">
+    <img class="hero-banner" src="{{ "media/hewang-group-banner-v1.webp" | relURL }}" width="2172" height="724" fetchpriority="high" decoding="async" alt="{{ if eq $lang "zh" }}双致密天体、弯曲时空与引力波涟漪的艺术想象图{{ else }}Artist's impression of two compact objects, curved spacetime and gravitational-wave ripples{{ end }}">
     <h1>{{ .Params.hero_title | default .Title }}</h1>
     <p class="lede">{{ .Params.hero_text }}</p>
     {{ with .Content }}<div class="hero-prose">{{ . }}</div>{{ end }}
