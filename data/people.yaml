@@ -98,6 +98,16 @@
     en: "Galactic-binary foreground search for space-based detectors: global fit and machine-learning methods."
     zh: "空间引力波探测中的银河系双星前景搜索：全局拟合与机器学习方法。"
 
+- name: {en: "Mingzhang Hu", zh: "胡明璋"}
+  since: "2025"
+  status: current
+  affiliation:
+    en: "East China University of Technology · Undergraduate"
+    zh: "东华理工大学 · 本科生"
+  research:
+    en: "Numerical relativity combined with machine learning."
+    zh: "数值相对论与机器学习的交叉研究。"
+
 - name: {en: "Xiubo Meng", zh: "蒙秀博"}
   since: "2025"
   status: current
