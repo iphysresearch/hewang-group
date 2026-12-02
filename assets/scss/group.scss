@@ -182,6 +182,7 @@ a:hover { color: var(--site-accent-hover); text-decoration: underline; }
 /* ---------- footer ---------- */
 
 .site-footer { border-top: 1px solid var(--site-line); padding: 22px 0 34px; color: var(--site-muted); font-size: 0.84rem; }
+.site-footer__visitors { width: 300px; max-width: calc(100% - 48px); margin: 0 auto 24px; background: var(--site-bg); }
 .site-footer__inner { max-width: var(--site-width); margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .site-footer a { color: var(--site-muted); }
 .site-footer a:hover { color: var(--site-accent); }

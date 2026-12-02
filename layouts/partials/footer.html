@@ -1,4 +1,6 @@
 <footer class="site-footer">
+  <div id="site-visitor-map" class="site-footer__visitors" aria-label="{{ if eq .Site.Language.Lang "zh" }}访客分布地图{{ else }}Visitor map{{ end }}"></div>
+  <script src="{{ "js/visitor-map.js" | relURL }}" defer></script>
   <div class="site-footer__inner">
     <span>© {{ now.Format "2006" }} {{ .Site.Title }}</span>
   </div>
