@@ -83,11 +83,6 @@
   research:
     en: "Foreground noise modelling and machine learning for space-based gravitational-wave detection."
     zh: "空间引力波探测的前景噪声建模与机器学习。"
-  news:
-    - date: "2026-12-02"
-      text:
-        en: "New preprint with He Wang and Minghui Du: joint inference of massive black-hole binaries and instrumental noise with learned Galactic-foreground subtraction in simulated Taiji data."
-        zh: "与王赫、杜明辉合作的新预印本公开：在模拟太极数据中结合学习得到的银河系前景扣除，联合推断大质量双黑洞与仪器噪声参数。"
   pubs:
     - title: "Joint Bayesian inference of massive black-hole binaries and instrumental noise with learned Galactic foreground subtraction"
       venue: "arXiv:2612.03439 · Preprint (2026)"
