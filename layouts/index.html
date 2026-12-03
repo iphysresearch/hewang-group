@@ -26,6 +26,9 @@
           <p class="member__affil">{{ partial "bi.html" (dict "v" .affiliation "lang" $lang) }}</p>
           {{ with .now }}<p class="member__now"><span class="member__now-label">{{ i18n "now_label" }}</span> {{ partial "bi.html" (dict "v" . "lang" $lang) }}</p>{{ end }}
           {{ with .research }}<p class="member__research">{{ partial "bi.html" (dict "v" . "lang" $lang) }}</p>{{ end }}
+          {{ range .news }}
+            <p class="member__news"><time datetime="{{ .date }}">{{ if eq $lang "zh" }}{{ dateFormat "2006年1月2日" .date }}{{ else }}{{ dateFormat "2 Jan 2006" .date }}{{ end }}</time> — {{ partial "bi.html" (dict "v" .text "lang" $lang) }}</p>
+          {{ end }}
           {{ with .pubs }}
             <ul class="member__pubs">
               {{ range . }}
