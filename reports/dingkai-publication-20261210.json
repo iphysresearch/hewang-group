@@ -1,0 +1,77 @@
+{
+  "source_url": "https://api.crossref.org/works/10.1088/1674-4527/aeae0c",
+  "verified_metadata": {
+    "DOI": "10.1088/1674-4527/aeae0c",
+    "title": [
+      "Learning Instrumental Noise Profiles in Signal-confusion Scenarios for Space-based Gravitational-wave Detectors"
+    ],
+    "author": [
+      {
+        "given": "Dingkai",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "South China Normal University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1353-391X",
+        "authenticated-orcid": true,
+        "given": "He",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Chinese Academy of Sciences (UCAS)"
+          },
+          {
+            "name": "University of Chinese Academy of Sciences (UCAS)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Research in Astronomy and Astrophysics"
+    ],
+    "volume": "27",
+    "issue": "4",
+    "page": "045004",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2027,
+          4,
+          29
+        ]
+      ]
+    }
+  },
+  "metadata_sha256": "9908b26598b7e8282d60cfc9d5c5a7ac25b47d46d3f2e3f400e1ed5681a6d34f",
+  "local_hugo_build": "0.151.2",
+  "english_and_chinese_publication_markup_passed": true,
+  "only_existing_publication_entry_changed": true,
+  "new_preprint_record_preserved": true
+}
