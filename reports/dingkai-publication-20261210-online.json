@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-09T16:19:50.607210+00:00",
+  "workflow_run": {
+    "conclusion": "success",
+    "headSha": "05462cc332acd5539d30c7296fb0f1c2dc990fea",
+    "jobs": [
+      {
+        "completedAt": "2026-12-09T16:17:31Z",
+        "conclusion": "success",
+        "databaseId": 148457060219,
+        "name": "build",
+        "startedAt": "2026-12-09T16:17:21Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-09T16:17:24Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-09T16:17:22Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T16:17:26Z",
+            "conclusion": "success",
+            "name": "Checkout",
+            "number": 2,
+            "startedAt": "2026-12-09T16:17:24Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T16:17:27Z",
+            "conclusion": "success",
+            "name": "Setup Hugo",
+            "number": 3,
+            "startedAt": "2026-12-09T16:17:26Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T16:17:27Z",
+            "conclusion": "success",
+            "name": "Setup Pages",
+            "number": 4,
+            "startedAt": "2026-12-09T16:17:27Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T16:17:27Z",
+            "conclusion": "success",
+            "name": "Build with Hugo",
+            "number": 5,
+            "startedAt": "2026-12-09T16:17:27Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T16:17:28Z",
+            "conclusion": "success",
+            "name": "Upload artifact",
+            "number": 6,
+            "startedAt": "2026-12-09T16:17:27Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T16:17:29Z",
+            "conclusion": "success",
+            "name": "Post Checkout",
+            "number": 12,
+            "startedAt": "2026-12-09T16:17:28Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T16:17:29Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 13,
+            "startedAt": "2026-12-09T16:17:29Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/iphysresearch/hewang-group/actions/runs/48347089252/job/148457060219"
+      },
+      {
+        "completedAt": "2026-12-09T16:17:47Z",
+        "conclusion": "success",
+        "databaseId": 148457220476,
+        "name": "deploy",
+        "startedAt": "2026-12-09T16:17:35Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-09T16:17:37Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-09T16:17:36Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T16:17:44Z",
+            "conclusion": "success",
+            "name": "Deploy to GitHub Pages",
+            "number": 2,
+            "startedAt": "2026-12-09T16:17:37Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T16:17:44Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 3,
+            "startedAt": "2026-12-09T16:17:44Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/iphysresearch/hewang-group/actions/runs/48347089252/job/148457220476"
+      }
+    ],
+    "status": "completed",
+    "url": "https://github.com/iphysresearch/hewang-group/actions/runs/48347089252"
+  },
+  "online_pages": [
+    {
+      "language": "en",
+      "url": "https://iphysresearch.github.io/hewang-group/",
+      "citation": "Learning Instrumental Noise Profiles in Signal-Confusion Scenarios for Space-Based Gravitational-Wave Detectors Res. Astron. Astrophys. 27(4), 045004 (2027; published online 9 Dec 2026)",
+      "sha256": "a2f7210de410ca0ad6d684a4a22dc4357fb77a9b01e24aae011bea79b5174abb",
+      "local_full_html_sha256": "a2f7210de410ca0ad6d684a4a22dc4357fb77a9b01e24aae011bea79b5174abb",
+      "full_html_matches_local": true,
+      "new_preprint_preserved": true
+    },
+    {
+      "language": "zh",
+      "url": "https://iphysresearch.github.io/hewang-group/zh/",
+      "citation": "Learning Instrumental Noise Profiles in Signal-Confusion Scenarios for Space-Based Gravitational-Wave Detectors Res. Astron. Astrophys. 27(4), 045004 (2027; published online 9 Dec 2026)",
+      "sha256": "6582804fd7b116b5059f806328b26ab4f42b0f766d7b48df4ae01e0ac92fb095",
+      "local_full_html_sha256": "6582804fd7b116b5059f806328b26ab4f42b0f766d7b48df4ae01e0ac92fb095",
+      "full_html_matches_local": true,
+      "new_preprint_preserved": true
+    }
+  ],
+  "actual_browser_interaction_claimed": false,
+  "verification_scope": "Hugo production build, both-language server-rendered HTML publication readback, DOI/title/volume/issue/article/online and issue-year distinction; no UI layout change"
+}
