@@ -1,5 +1,6 @@
 {{ $home := .Site.Home }}
 {{ $lang := .Site.Language.Lang }}
+{{ partial "site/opportunity-banner.html" . }}
 <header class="site-header">
   <div class="site-header__inner">
     <a class="site-brand" href="{{ $home.RelPermalink }}">{{ .Site.Title }}</a>

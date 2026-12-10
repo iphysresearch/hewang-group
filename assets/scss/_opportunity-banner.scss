@@ -1,0 +1,77 @@
+// A quiet, shared announcement above the two sites' dark navigation bars.
+.opportunity-banner {
+  --opportunity-bg: #eaf4fb;
+  --opportunity-ink: #173c56;
+  --opportunity-link: #005a9c;
+  --opportunity-line: #c8dfef;
+  background: var(--opportunity-bg);
+  color: var(--opportunity-ink);
+  border-bottom: 1px solid var(--opportunity-line);
+  font-family: var(--site-font);
+  font-size: 13px;
+  line-height: 1.5;
+}
+body.dark .opportunity-banner {
+  --opportunity-bg: #1d3443;
+  --opportunity-ink: #e3eff7;
+  --opportunity-link: #a2d5f7;
+  --opportunity-line: #345163;
+}
+.opportunity-banner[hidden] { display: none !important; }
+.opportunity-banner__inner {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  max-width: var(--site-width);
+  min-height: 40px;
+  margin: 0 auto;
+  padding: 4px 24px;
+}
+.opportunity-banner__message {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px 12px;
+  margin: 0;
+  text-align: center;
+}
+.opportunity-banner__message strong { font-weight: 600; }
+.opportunity-banner__detail { opacity: 0.85; }
+.opportunity-banner a.opportunity-banner__contact,
+body.dark .opportunity-banner a.opportunity-banner__contact {
+  color: var(--opportunity-link);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.opportunity-banner__close {
+  display: inline-flex;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.opportunity-banner__close:hover { background: var(--opportunity-line); }
+.opportunity-banner a:focus-visible,
+.opportunity-banner__close:focus-visible {
+  outline: 2px solid var(--opportunity-link) !important;
+  outline-offset: 2px;
+}
+@media (max-width: 760px) {
+  .opportunity-banner__inner { gap: 8px; padding: 6px 16px; }
+  .opportunity-banner__message { display: block; }
+  .opportunity-banner__message strong { margin-right: 12px; }
+  .opportunity-banner__detail { display: none; }
+}

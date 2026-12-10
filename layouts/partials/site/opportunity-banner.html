@@ -1,0 +1,20 @@
+{{- with site.Params.opportunity_banner -}}
+{{- if .enable -}}
+<aside class="opportunity-banner" id="opportunity-banner" aria-label="Research opportunities" lang="en" data-dismiss-key="hewang:opportunity-banner:2026-12">
+  <div class="opportunity-banner__inner">
+    <p class="opportunity-banner__message">
+      <strong>{{ .message }}</strong>
+      <span class="opportunity-banner__detail">{{ .detail }}</span>
+      <a class="opportunity-banner__contact" href="{{ .contact_url | safeURL }}">{{ .contact_label }}</a>
+    </p>
+    <button class="opportunity-banner__close" type="button" aria-label="Dismiss research opportunities announcement">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</aside>
+{{- with resources.Get "js/site/opportunity-banner.js" -}}
+  {{- $script := . | minify | fingerprint "sha256" -}}
+  <script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+{{- end -}}
+{{- end -}}
+{{- end -}}

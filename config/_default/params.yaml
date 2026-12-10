@@ -1,0 +1,6 @@
+opportunity_banner:
+  enable: true
+  message: "He Wang is currently looking for a new research position."
+  detail: "Gravitational-wave astronomy & AI for science."
+  contact_label: "Contact He"
+  contact_url: "mailto:hewang@ucas.ac.cn?subject=Research%20opportunities"
