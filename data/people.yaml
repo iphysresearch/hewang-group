@@ -63,6 +63,10 @@
   research:
     en: "Gravitational-wave detection algorithms based on the fractional Fourier transform."
     zh: "基于分数阶傅里叶变换的引力波探测算法。"
+  pubs:
+    - title: "Fractional Fourier Dechirp Filtering for Gravitational-Wave Transients"
+      venue: "arXiv:2612.16940 · Preprint (2026)"
+      url: "https://arxiv.org/abs/2612.16940"
 
 - name: {en: "Xudong Wang", zh: "王旭东"}
   since: "2025"
@@ -88,7 +92,7 @@
       venue: "arXiv:2612.03439 · Preprint (2026)"
       url: "https://arxiv.org/abs/2612.03439"
     - title: "Learning Instrumental Noise Profiles in Signal-Confusion Scenarios for Space-Based Gravitational-Wave Detectors"
-      venue: "Res. Astron. Astrophys. 27(4), 045004 (2027; published online 9 Dec 2026)"
+      venue: "Res. Astron. Astrophys. 27(4), 045004 (2027)"
       url: "https://doi.org/10.1088/1674-4527/aeae0c"
 
 - name: {en: "Jianan Zhang", zh: "张加楠"}
@@ -178,9 +182,9 @@
     - title: "Deep learning-driven likelihood-free parameter inference for 21-cm forest observations"
       venue: "Commun. Phys. 8, 220 (2025)"
       url: "https://arxiv.org/abs/2407.14298"
-    - title: "Consistency of the CPL dark-energy model with cosmological data"
-      venue: "arXiv:2610.31044"
-      url: "https://arxiv.org/abs/2610.31044"
+    - title: "Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions"
+      venue: "arXiv:2612.15198"
+      url: "https://arxiv.org/abs/2612.15198"
 
 - name: {en: "Yu-Xin Wang", zh: "王钰鑫"}
   since: "2023–2025"
